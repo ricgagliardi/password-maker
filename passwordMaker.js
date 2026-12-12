@@ -1,14 +1,3 @@
-/* TODO
-x  make command line version first
-x    get data from old program, into typed arrays <-- too easy to just make plain arrays
-x    get algorithm from old code
-x    modify as needed to run
-  convert to deno-deploy server
-  test locally
-  open account
-  deploy to deno service
-
-*/
 
 // const decoder = new TextDecoder('utf-8')
 
